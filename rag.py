@@ -35,7 +35,7 @@ print("=" * 60)
 
 # Initialize the LLM
 llm = ChatOpenAI(
-    model="openai/gpt-oss-120b",
+    model="openai/gpt-3.5-turbo",
     temperature=0.6,
     openai_api_key=os.getenv("OPENROUTER_API_KEY"),
     openai_api_base="https://openrouter.ai/api/v1",
@@ -112,7 +112,7 @@ PHASE 4: RETRIEVE AND ANSWER
 print("\n🤔 PHASE 4: Testing RAG with a question...")
 
 # User's question
-question = "What is China known for in technology?"
+question = "how long china Great wall ?"
 
 print(f"   Question: '{question}'")
 
